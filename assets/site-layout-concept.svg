@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Howard Stampede preliminary complex master plan</title>
+  <desc id="desc">A professional, not-to-scale concept map for an approximately 370-acre study area near Helena, Montana. It shows a rodeo stadium, indoor FFA arena, livestock barns, fair and market, event services, RV camping, public parking, internal roads, pedestrian routes, separate livestock circulation, open-space buffers, and a possible entrance from York Road.</desc>
+  <defs>
+    <pattern id="field-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.2" fill="#927a59" opacity=".22"/></pattern>
+    <pattern id="parking-stalls" width="18" height="30" patternUnits="userSpaceOnUse"><path d="M1 0v30" stroke="#6d6255" stroke-width="1" opacity=".42"/></pattern>
+    <pattern id="tree-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="6" cy="7" r="4" fill="#718362"/><circle cx="16" cy="16" r="4" fill="#83916e"/></pattern>
+    <marker id="arrow-gold" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#b18a52"/></marker>
+    <style>
+      .label{font:700 13px Arial,sans-serif;letter-spacing:1px;fill:#34171d}
+      .small{font:600 10px Arial,sans-serif;letter-spacing:.7px;fill:#665546}
+      .tiny{font:600 8px Arial,sans-serif;letter-spacing:.55px;fill:#665546}
+      .road-edge{fill:none;stroke:#c4b79f;stroke-width:22;stroke-linecap:round;stroke-linejoin:round}
+      .road{fill:none;stroke:#f7f0e2;stroke-width:16;stroke-linecap:round;stroke-linejoin:round}
+      .road-mark{fill:none;stroke:#a99a80;stroke-width:1.4;stroke-dasharray:8 8;stroke-linecap:round}
+      .zone{stroke-width:2}
+      .node{fill:#faf6ec;stroke:#7b6550;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1200" height="780" fill="#e9dcc3"/>
+  <rect x="24" y="24" width="1152" height="732" rx="18" fill="#fcf8ee"/>
+  <text x="58" y="65" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.4" fill="#75513a">HOWARD STAMPEDE · HELENA, MONTANA</text>
+  <text x="58" y="91" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing=".5" fill="#641f29">PRELIMINARY COMPLEX MASTER PLAN</text>
+  <text x="1138" y="63" text-anchor="end" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.4" fill="#641f29">CONCEPT STUDY AREA</text>
+  <text x="1138" y="83" text-anchor="end" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#75513a">≈ 370 GROSS ACRES · 320–420 AC RANGE</text>
+  <path d="M138 189 252 145 433 151 518 127 801 151 896 165 979 221 1008 303 980 352 934 386 889 430 851 474 809 526 759 569 739 610 708 646 668 670 620 678 570 661 515 640 466 614 432 585 367 482 304 453 246 418 198 382 164 344 143 305 145 236Z" fill="#f3ead6" stroke="#641f29" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M149 220 252 161 430 167 516 143 797 166 887 179 961 228 986 302 959 344 916 377 871 421 833 465 791 514 746 553 728 597 700 630 665 650 620 655 575 642 522 620 475 595 441 565 371 468 309 439 252 405 205 372 175 339 154 304 155 239Z" fill="url(#field-dots)"/>
+
+  <!-- retained open space / drainage study zones -->
+  <path d="M226 178 345 166 467 172 516 151 650 163 631 207 564 227 478 224 398 211 320 228 230 215Z" fill="#d9e0c8" stroke="#879477" stroke-width="2"/>
+  <path d="M813 177 890 182 950 224 970 285 936 326 887 358 845 344 822 305Z" fill="#dfe5d2" stroke="#879477" stroke-width="2"/>
+  <path d="M226 178 345 166 467 172 516 151 650 163 631 207 564 227 478 224 398 211 320 228 230 215Z" fill="url(#tree-dots)" opacity=".45"/>
+  <text x="436" y="196" text-anchor="middle" class="small">NORTH OPEN SPACE / DRAINAGE RESERVE · 40–60 AC</text>
+  <text x="892" y="253" text-anchor="middle" class="small">LANDSCAPE BUFFER</text>
+
+  <!-- internal perimeter loop and access roads -->
+  <path class="road-edge" d="M204 282C260 250 319 242 400 245L704 239C794 237 868 263 909 309C933 337 930 377 895 414L827 482C780 528 712 548 641 525L469 486C386 468 310 442 248 398C208 370 190 327 204 282Z"/>
+  <path class="road" d="M204 282C260 250 319 242 400 245L704 239C794 237 868 263 909 309C933 337 930 377 895 414L827 482C780 528 712 548 641 525L469 486C386 468 310 442 248 398C208 370 190 327 204 282Z"/>
+  <path class="road-mark" d="M204 282C260 250 319 242 400 245L704 239C794 237 868 263 909 309C933 337 930 377 895 414L827 482C780 528 712 548 641 525L469 486C386 468 310 442 248 398C208 370 190 327 204 282Z"/>
+  <path class="road-edge" d="M1000 300 930 315 867 331 797 348"/>
+  <path class="road" d="M1000 300 930 315 867 331 797 348"/>
+  <path class="road-mark" d="M1000 300 930 315 867 331 797 348"/>
+  <path class="road-edge" d="M949 404 900 439 862 486"/>
+  <path class="road" d="M949 404 900 439 862 486"/>
+  <path class="road-mark" d="M949 404 900 439 862 486"/>
+  <path class="road-edge" d="M356 460 402 430 438 405"/>
+  <path class="road" d="M356 460 402 430 438 405"/>
+  <path class="road-mark" d="M356 460 402 430 438 405"/>
+
+  <!-- main stadium district -->
+  <g>
+    <ellipse cx="514" cy="372" rx="166" ry="120" fill="#641f29" stroke="#4c1921" stroke-width="3"/>
+    <ellipse cx="514" cy="372" rx="128" ry="83" fill="#ead6ad" stroke="#f4ead6" stroke-width="4"/>
+    <ellipse cx="514" cy="372" rx="91" ry="53" fill="#a87945" stroke="#75513a" stroke-width="2"/>
+    <path d="M423 372h182M514 319v106" stroke="#d8bd8b" stroke-width="1.5" opacity=".9"/>
+    <path d="M378 285h272M378 295h272M378 448h272M378 458h272" stroke="#f4ead6" stroke-width="3" opacity=".75"/>
+    <text x="514" y="367" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.2" fill="#34171d">RODEO STADIUM</text>
+    <text x="514" y="389" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#34171d">20–25 AC · 15,000–17,000 SEAT CONCEPT</text>
+  </g>
+
+  <!-- indoor show and livestock operations -->
+  <g>
+    <rect class="zone" x="667" y="253" width="156" height="137" rx="10" fill="#d8bd8b" stroke="#75513a"/>
+    <rect x="682" y="268" width="126" height="76" rx="4" fill="#f8f0df" stroke="#9b7b51" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <path d="M689 351h113" stroke="#75513a" stroke-width="3"/>
+    <text x="745" y="300" text-anchor="middle" class="label">INDOOR FFA</text>
+    <text x="745" y="319" text-anchor="middle" class="label">&amp; SHOW ARENA</text>
+    <text x="745" y="371" text-anchor="middle" class="tiny">8–12 AC · ≈2,500 SEATS</text>
+    <rect class="zone" x="832" y="259" width="113" height="139" rx="8" fill="#b18a67" stroke="#75513a"/>
+    <rect x="843" y="273" width="40" height="45" fill="#f0e5d1" stroke="#8b6849"/>
+    <rect x="890" y="273" width="43" height="45" fill="#f0e5d1" stroke="#8b6849"/>
+    <rect x="843" y="325" width="40" height="45" fill="#f0e5d1" stroke="#8b6849"/>
+    <rect x="890" y="325" width="43" height="45" fill="#f0e5d1" stroke="#8b6849"/>
+    <text x="889" y="387" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="700" fill="#fff8ea">BARN / STOCK PENS</text>
+    <text x="888" y="414" text-anchor="middle" class="tiny">25–35 AC · 300–500 STALLS*</text>
+  </g>
+
+  <!-- midway, guest services and overnight district -->
+  <g>
+    <rect class="zone" x="261" y="426" width="174" height="94" rx="10" fill="#c9a36d" stroke="#9a7447"/>
+    <circle cx="292" cy="456" r="18" fill="none" stroke="#75513a" stroke-width="2"/><circle cx="292" cy="456" r="4" fill="#75513a"/>
+    <path d="M292 438v36m-18-18h36m-13-13-10 26m0-26 10 26" stroke="#75513a" stroke-width="1"/>
+    <path d="M321 444h95M321 457h95M321 470h95" stroke="#f8f0df" stroke-width="2" opacity=".75"/>
+    <text x="348" y="493" text-anchor="middle" class="label">FAIR · FOOD · MARKET</text>
+    <text x="348" y="509" text-anchor="middle" class="tiny">25–35 AC · MIDWAY &amp; VENDORS</text>
+    <rect class="zone" x="492" y="486" width="265" height="43" rx="7" fill="#f4ead6" stroke="#9a7447"/>
+    <rect x="502" y="493" width="48" height="28" rx="4" fill="#641f29"/>
+    <text x="526" y="511" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="700" fill="#f4ead6">GATE</text>
+    <text x="648" y="504" text-anchor="middle" class="small">TICKETS · CONCESSIONS · FIRST AID</text>
+    <text x="648" y="518" text-anchor="middle" class="tiny">8–12 AC · PUBLIC SERVICES / EVENT OPS</text>
+    <rect class="zone" x="765" y="426" width="151" height="102" rx="9" fill="#dfe5d2" stroke="#718362"/>
+    <path d="M782 443v42m24-42v42m24-42v42m24-42v42m24-42v42m-96-23h117" stroke="#718362" stroke-width="1.4"/>
+    <text x="840" y="504" text-anchor="middle" class="label">RV / CAMPERS</text>
+    <text x="840" y="518" text-anchor="middle" class="tiny">30–40 AC · SEPARATE OVERNIGHT LOOP</text>
+  </g>
+
+  <!-- event parking and separate public/animal movement -->
+  <g>
+    <rect x="489" y="540" width="251" height="66" rx="7" fill="#e4d7bd" stroke="#8b6849" stroke-width="2"/>
+    <rect x="500" y="548" width="105" height="30" fill="url(#parking-stalls)"/>
+    <rect x="621" y="548" width="105" height="30" fill="url(#parking-stalls)"/>
+    <path d="M500 583h226" stroke="#8b6849" stroke-width="2"/>
+    <text x="614" y="598" text-anchor="middle" class="small">PUBLIC PARKING · ACCESSIBLE · BUS · DROP-OFF</text>
+    <text x="614" y="621" text-anchor="middle" class="tiny">45–55 AC · 4,500–5,500 SPACE CONCEPT*</text>
+    <path d="M610 540C608 526 601 515 590 506 578 497 570 486 565 472" fill="none" stroke="#b18a52" stroke-width="4" marker-end="url(#arrow-gold)"/>
+    <text x="492" y="534" class="tiny">PEDESTRIAN PROMENADE</text>
+    <path d="M829 338C820 370 804 407 786 432L747 453" fill="none" stroke="#75513a" stroke-width="3" stroke-dasharray="7 6"/>
+    <text x="850" y="438" class="tiny">CONTROLLED LIVESTOCK ROUTE</text>
+  </g>
+
+  <!-- entry points and context -->
+  <path d="M1089 342 1012 342 980 327" fill="none" stroke="#75513a" stroke-width="3" marker-end="url(#arrow-gold)"/>
+  <circle cx="1007" cy="340" r="7" fill="#641f29" stroke="#fcf8ee" stroke-width="3"/>
+  <text x="1086" y="322" text-anchor="end" class="small">POTENTIAL PUBLIC GATE</text>
+  <path d="M1070 478 906 478 833 500" fill="none" stroke="#75513a" stroke-width="3" marker-end="url(#arrow-gold)"/>
+  <circle cx="833" cy="500" r="7" fill="#75513a" stroke="#fcf8ee" stroke-width="3"/>
+  <text x="1090" y="468" text-anchor="end" class="small">SEPARATE SERVICE GATE</text>
+  <path d="M1100 260V180m0 0-10 15m10-15 10 15" fill="none" stroke="#641f29" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1100" y="168" text-anchor="middle" class="small">N</text>
+  <text x="1060" y="520" transform="rotate(-67 1060 520)" class="small">YORK ROAD · POSSIBLE ACCESS CONNECTION</text>
+
+  <!-- legend and planning notes -->
+  <path d="M58 690h1084" stroke="#d2c5ad" stroke-width="1"/>
+  <rect x="61" y="706" width="15" height="12" rx="2" fill="#641f29"/><text x="82" y="716" class="tiny">PUBLIC VENUE</text>
+  <rect x="196" y="706" width="15" height="12" rx="2" fill="#d8bd8b"/><text x="217" y="716" class="tiny">SHOW / OPERATIONS</text>
+  <rect x="362" y="706" width="15" height="12" rx="2" fill="#dfe5d2"/><text x="383" y="716" class="tiny">OPEN SPACE / CAMPING</text>
+  <path d="M548 712h31" stroke="#a99a80" stroke-width="5"/><text x="587" y="716" class="tiny">INTERNAL LOOP ROAD</text>
+  <path d="M735 712h31" stroke="#b18a52" stroke-width="3"/><text x="774" y="716" class="tiny">PEDESTRIAN ROUTE</text>
+  <text x="1138" y="716" text-anchor="end" class="tiny">SCHEMATIC · NOT TO SCALE</text>
+  <text x="600" y="742" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#776e63">Planning concept only. Parcel boundary, acreage, York Road access, circulation, utilities, drainage, environmental conditions and capacity require survey and professional review.</text>
+</svg>
