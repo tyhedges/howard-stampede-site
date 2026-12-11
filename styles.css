@@ -16,6 +16,7 @@
 @media(max-width:680px){.brand{gap:3px}.brand-mark{width:40px;height:40px}.brand-word{font-size:17px}.rope-underline{height:6px;margin-top:1px}}
 .contact-method .contact-value{font-size:11px;letter-spacing:0;text-transform:none;font-weight:400;color:rgba(243,234,216,.76)}
 
+
 /* Hero layout: landscape photo left, headline right */
 .hero-grain{position:absolute;inset:0;pointer-events:none}
 .hero-art{grid-column:1;grid-row:1;border-right:3px solid var(--sand);background:none}
@@ -25,11 +26,16 @@
 @media(max-width:900px){.hero-copy{padding-left:clamp(32px,6vw,65px);padding-right:5vw}}
 @media(max-width:680px){.hero-art{order:0;border-right:0;border-bottom:3px solid var(--sand);min-height:345px}.hero-copy{order:1;padding:70px 8vw 54px}.hero-bottom{order:2}}
 
+
 /* Supplied transparent bull-and-wire artwork, recolored to the title maroon */
 .brand-mark-image{display:block;width:51px;height:51px;flex:0 0 51px;object-fit:contain}
 @media(max-width:900px){.brand-mark-image{width:45px;height:45px;flex-basis:45px}}
 @media(max-width:680px){.brand-mark-image{width:40px;height:40px;flex-basis:40px}}
 
+
 /* Braided-rope image beneath both brand words */
 .rope-underline{display:block;width:92%;height:7px;object-fit:cover;object-position:center;filter:grayscale(1) sepia(1) saturate(1.8) hue-rotate(315deg) brightness(.55) contrast(1.05);margin:2px auto 0}
 @media(max-width:680px){.rope-underline{width:88%;height:5px;margin-top:1px}}
+
+
+.scratch-entry-link{display:inline-block;margin-top:20px;color:var(--sand)}.scratch-entry-link:hover{color:var(--cream)}
